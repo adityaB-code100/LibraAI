@@ -1,0 +1,22 @@
+[project]
+name = "libra-ai"
+version = "0.1.0"
+description = "Libra AI — AI-Powered Academic Library with Agentic RAG and Page-Level Citations"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb",
+    "flask",
+    "flask-cors",
+    "gunicorn",
+    "langchain",
+    "langchain-chroma",
+    "langchain-community",
+    "langchain-google-genai",
+    "langchain-huggingface",
+    "langgraph",
+    "pypdf",
+    "pytest",
+    "python-dotenv",
+    "sentence-transformers",
+]

@@ -1,0 +1,23 @@
+# Core AI & Agent Orchestration
+langchain
+langchain-community
+langchain-google-genai
+langchain-huggingface
+langchain-chroma
+langgraph
+
+# Vector Store & Embeddings
+chromadb
+sentence-transformers
+
+# Web Backend (Flask)
+flask
+flask-cors
+gunicorn
+
+# Utilities & Document Processing
+python-dotenv
+pypdf
+
+# Testing
+pytest

@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables (contains your API key!)
+.env
+
+# ChromaDB & SQLite persisted data (local stores - don't push)
+chroma_db/
+src/CHROMA_DIR/
+src/libra_ai.db*
+src/data/
+# Uploaded PDFs (your textbooks - copyright + large file size)
+data/*.pdf
+src/data/*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings (optional, personal preference)
+.vscode/
+tests/
+# OS-specific junk files
+.DS_Store
+Thumbs.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
